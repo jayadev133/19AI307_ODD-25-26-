@@ -97,9 +97,3 @@ public class Main {
 
 ## RESULT:
 Thus, the program using Composition and Abstract Factory Pattern was successfully implemented and executed to create animal interactions for African and Asian regions.
-
-## OUTPUT:
-
-
-
-## RESULT:
